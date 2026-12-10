@@ -15,7 +15,7 @@ defineProps({ profile: { type: Object, required: true } })
       </div>
     </div>
     <figure class="hero-art">
-      <img :src="doodle" width="1448" height="1086" alt="拿著筆電大笑的塗鴉角色，周圍是青蛙、粉紅貓、星星和色票。">
+      <img :src="doodle" width="1448" height="1086" alt="城市上空，哥吉拉的藍色吐息與三頭基多拉的閃電相撞，摩斯拉飛過，金剛在一旁擋住碎石。">
       <figcaption aria-hidden="true">made of doodles! ↖</figcaption>
     </figure>
   </section>
